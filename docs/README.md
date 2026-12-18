@@ -9,6 +9,7 @@ Diese Dokumentation wird direkt aus der Implementierung im Repository abgeleitet
 - [Dokumentationsstatus](./DOCUMENTATION_STATUS.md)
 - [Phase-1/2-Abnahmecheck](./PHASE1_PHASE2_CHECK.md)
 - [Phase-3-Abnahmecheck](./PHASE3_CHECK.md)
+- [Phase-4-Abnahmecheck](./PHASE4_CHECK.md)
 
 ## Architektur
 
@@ -69,6 +70,7 @@ Diese Dokumentation wird direkt aus der Implementierung im Repository abgeleitet
 - [RT Statistics (`chstats`)](./kernel/statistics.md)
 - [RT Time Measurement (`chtm`)](./kernel/time-measurement.md)
 - [RT Trace (`chtrace`)](./kernel/trace.md)
+- [NIL-Kernel (`os/nil`)](./kernel/nil-kernel.md)
 - [XHAL-Core (`os/xhal`)](./xhal/xhal-core.md)
 - [XHAL Base Driver (`hal_base_driver`)](./xhal/base-driver.md)
 - [XHAL Callback Base Driver (`hal_cb_driver`)](./xhal/cb-driver.md)
@@ -97,6 +99,32 @@ Diese Dokumentation wird direkt aus der Implementierung im Repository abgeleitet
 - [XHAL Queues (`hal_queues`)](./xhal/queues.md)
 - [XHAL Safety (`hal_safety`)](./xhal/safety.md)
 - [XHAL ST (`hal_st`)](./xhal/st.md)
+- [STM32-Portübersicht (`os/hal|os/xhal/ports/STM32`)](./ports/stm32/stm32-port-uebersicht.md)
+- [STM32 Build und Variantenauswahl](./ports/stm32/stm32-build-und-varianten.md)
+- [STM32 IRQ- und `.inc`-Pattern](./ports/stm32/stm32-irq-und-inc-pattern.md)
+- [STM32 RCC/Clock/Registry](./ports/stm32/stm32-rcc-clock-und-registry.md)
+- [STM32 LLD-Matrix HAL vs. XHAL](./ports/stm32/stm32-lld-matrix-hal-vs-xhal.md)
+- [OSLIB Core (`os/oslib`)](./oslib/oslib-core.md)
+- [OSLIB IPC- und Runtime-Bausteine](./oslib/oslib-ipc-und-runtime-bausteine.md)
+- [Common Struktur und Buildpfade (`os/common`)](./common/common-struktur-und-buildpfade.md)
+- [Common Port- und Startup-Architektur](./common/common-port-und-startup-architektur.md)
+- [Common OOP/Utils/Abstractions](./common/common-oop-utils-und-abstractions.md)
+- [SB-Sandbox Architektur (`os/sb`)](./sb/sandbox-architektur.md)
+- [SB Host- und Syscall-Pfade (`os/sb/host`)](./sb/host-und-syscall-pfade.md)
+- [SB VIO/VRQ/Posix-Integration (`os/sb`)](./sb/vio-vrq-posix-integration.md)
+- [SB User-API und libc-Bridge (`os/sb/user`)](./sb/user-api-und-libc-bridge.md)
+- [VFS Core (`os/vfs`)](./vfs/vfs-core.md)
+- [VFS Treiberfamilien (`os/vfs`)](./vfs/vfs-treiberfamilien.md)
+- [VFS Parser/Pfade/Nodes (`os/vfs`)](./vfs/parser-pfade-nodes.md)
+- [VFS Codegen und Treiberdetails (`os/vfs`)](./vfs/codegen-und-treiberdetail.md)
+- [VNS Netif/Socket Basisklassen (`os/vns`)](./vns/vns-netif.md)
+- [VNS Modulabdeckung (`os/vns`)](./vns/vns-modulabdeckung.md)
+- [EX Sensor-Interfaces und Treiberstruktur (`os/ex`)](./ex/ex-sensors-und-treiber.md)
+- [EX Treiberkatalog (`os/ex/devices`)](./ex/ex-treiberkatalog.md)
+- [Testlandschaft – Überblick (`test*`, `os/test`)](./testing/testing-uebersicht.md)
+- [Test-Suite-Architektur (`test/*`, `os/test`)](./testing/test-suite-architektur.md)
+- [RT Storm-Tests (`testrt/*_STORM`)](./testing/testrt-storm-tests.md)
+- [HAL-Testmatrix (`testhal/*`)](./testing/testhal-matrix.md)
 
 ## Hinweise zur Methodik
 
