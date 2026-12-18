@@ -10,6 +10,7 @@ Diese Dokumentation wird direkt aus der Implementierung im Repository abgeleitet
 - [Phase-1/2-Abnahmecheck](./PHASE1_PHASE2_CHECK.md)
 - [Phase-3-Abnahmecheck](./PHASE3_CHECK.md)
 - [Phase-4-Abnahmecheck](./PHASE4_CHECK.md)
+- [Phase-5-Abnahmecheck](./PHASE5_CHECK.md)
 
 ## Architektur
 
@@ -104,6 +105,10 @@ Diese Dokumentation wird direkt aus der Implementierung im Repository abgeleitet
 - [STM32 IRQ- und `.inc`-Pattern](./ports/stm32/stm32-irq-und-inc-pattern.md)
 - [STM32 RCC/Clock/Registry](./ports/stm32/stm32-rcc-clock-und-registry.md)
 - [STM32 LLD-Matrix HAL vs. XHAL](./ports/stm32/stm32-lld-matrix-hal-vs-xhal.md)
+- [STM32 TIMv1 End-to-End (GPT/ICU/PWM)](./ports/stm32/stm32-tim-end-to-end.md)
+- [STM32 USART End-to-End (Serial/SIO/UART)](./ports/stm32/stm32-usart-end-to-end.md)
+- [STM32 I2C End-to-End (I2Cv4/Fallback)](./ports/stm32/stm32-i2c-end-to-end.md)
+- [STM32 CAN/FDCAN End-to-End](./ports/stm32/stm32-can-fdcan-end-to-end.md)
 - [OSLIB Core (`os/oslib`)](./oslib/oslib-core.md)
 - [OSLIB IPC- und Runtime-Bausteine](./oslib/oslib-ipc-und-runtime-bausteine.md)
 - [Common Struktur und Buildpfade (`os/common`)](./common/common-struktur-und-buildpfade.md)
@@ -125,6 +130,7 @@ Diese Dokumentation wird direkt aus der Implementierung im Repository abgeleitet
 - [Test-Suite-Architektur (`test/*`, `os/test`)](./testing/test-suite-architektur.md)
 - [RT Storm-Tests (`testrt/*_STORM`)](./testing/testrt-storm-tests.md)
 - [HAL-Testmatrix (`testhal/*`)](./testing/testhal-matrix.md)
+- [Glossar (Begriffe und Semantik)](./glossar.md)
 
 ## Hinweise zur Methodik
 

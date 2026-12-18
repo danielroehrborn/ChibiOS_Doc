@@ -16,8 +16,9 @@ Statuswerte:
 | Phase-1/2-Abnahmecheck | Dokumentation erstellt | `docs/PHASE1_PHASE2_CHECK.md` erstellt |
 | Phase-3-Abnahmecheck | Dokumentation erstellt | `docs/PHASE3_CHECK.md` erstellt |
 | Phase-4-Abnahmecheck | Dokumentation erstellt | `docs/PHASE4_CHECK.md` erstellt |
-| Architektur: Gesamtarchitektur (Phase 2) | Dokumentation erstellt | Erstfassung in `docs/architecture/gesamtarchitektur.md` erstellt |
-| Architektur: HAL/XHAL Init-Pfad | Dokumentation erstellt | Erstfassung inkl. Ablaufdiagramm vorhanden |
+| Phase-5-Abnahmecheck | Überprüft | `docs/PHASE5_CHECK.md` erstellt und mit Inventarabgleich ergänzt |
+| Architektur: Gesamtarchitektur (Phase 2) | Überprüft | `docs/architecture/gesamtarchitektur.md` vorhanden, im README verlinkt und deckt den geplanten Scope (Schichten/Startpfade/Scheduler/IRQ/Zeit/Sync/Fehlerpfade) ab |
+| Architektur: HAL/XHAL Init-Pfad | Überprüft | `docs/architecture/hal-xhal-initialisierung.md` vorhanden, im README verlinkt und deckt Init-Reihenfolge/Feature-Gating/Board-Hooks ab |
 | XHAL-Core (`os/xhal`) | Dokumentation erstellt | Core-Modul in `docs/xhal/xhal-core.md` dokumentiert |
 | XHAL `hal_base_driver` | Dokumentation erstellt | Zustandsautomat, API-Verträge, Fehlercodes dokumentiert |
 | XHAL `hal_cb_driver` | Dokumentation erstellt | `docs/xhal/cb-driver.md` erstellt |
@@ -99,20 +100,21 @@ Statuswerte:
 | XHAL `hal_queues` | Dokumentation erstellt | `docs/xhal/queues.md` erstellt |
 | XHAL `hal_safety` | Dokumentation erstellt | `docs/xhal/safety.md` erstellt |
 | XHAL `hal_st` | Dokumentation erstellt | `docs/xhal/st.md` erstellt |
-| STM32-Ports/LLDs (`os/hal/ports/STM32`, `os/xhal/ports/STM32`) | Dokumentation erstellt | Übersichts-/Build-/IRQ-/RCC-/Matrixdoku in `docs/ports/stm32/*.md` erstellt |
+| STM32-Ports/LLDs (`os/hal/ports/STM32`, `os/xhal/ports/STM32`) | Überprüft | Übersichts-/Build-/IRQ-/RCC-/Matrixdoku plus End-to-End-Familienseiten (TIM/USART/I2C/CAN-FDCAN) in `docs/ports/stm32/*.md` erstellt und gegen LLD/ISR/Buildpfade abgeglichen |
 | OSLIB (`os/oslib`) | Dokumentation erstellt | Core- sowie IPC/Runtime-Bausteine in `docs/oslib/*.md` dokumentiert |
 | Common (`os/common`) | Dokumentation erstellt | Struktur/Build, Port/Startup und OOP/Utils/Abstractions in `docs/common/*.md` dokumentiert |
 | SB (`os/sb`) | Überprüft | Architektur, Host/Syscall, VIO/VRQ/Posix und User-Bridge in `docs/sb/*.md` dokumentiert |
 | VFS (`os/vfs`) | Überprüft | Core, Treiberfamilien, Parser/Pfade/Nodes und Codegen in `docs/vfs/*.md` dokumentiert |
 | VNS (`os/vns`) | Überprüft | `vnsnetif`-Basisklassen und Modulabdeckung in `docs/vns/*.md` dokumentiert |
 | EX (`os/ex`) | Überprüft | Interfacearchitektur plus Treiberkatalog in `docs/ex/*.md` dokumentiert |
-| Testlandschaft (`test*`) | Dokumentation erstellt | Überblick, Suite-Architektur, Storm-Tests und HAL-Matrix in `docs/testing/*.md` dokumentiert |
+| Testlandschaft (`test*`) | Überprüft | Überblick, Suite-Architektur, Storm-Tests und HAL-Matrix in `docs/testing/*.md` dokumentiert und gegen Baumstruktur abgeglichen |
+| Glossar | Überprüft | `docs/glossar.md` erstellt und als Querschnittsbegriffe für Kernel/HAL/XHAL/SB/VFS/VNS verankert |
 
 ## Nächste sinnvolle Arbeitspakete
 
-1. STM32-Ports/LLDs pro konkreter Treiberfamilie weiter vertiefen (z. B. TIM/USART/I2C/FDCAN end-to-end).
-2. Testlandschaft um detaillierte Einzelanalysen je `testhal`-Kategorie erweitern (z. B. USB, SPI, RTC end-to-end inkl. `cfg`-Diffs).
-3. Modulübergreifende Querschnittsdokumente (Call-Graphs, Portierungsleitfäden) ergänzen.
+1. Testlandschaft um detaillierte Einzelanalysen je `testhal`-Kategorie erweitern (z. B. USB, SPI, RTC end-to-end inkl. `cfg`-Diffs).
+2. Modulübergreifende Querschnittsdokumente (Call-Graphs, Portierungsleitfäden) ergänzen.
+3. Systematische Gegenüberstellung bestehender `doc/`-Manuals gegen Implementierungsstand ergänzen.
 
 ## Offene Lücken
 
